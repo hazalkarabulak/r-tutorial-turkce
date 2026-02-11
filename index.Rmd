@@ -1,0 +1,26 @@
+
+---
+title: "R'yi Sıfırdan Öğreniyorum"
+author: "Hazal Karabulak"
+date: "`r Sys.Date()`"
+site: bookdown::bookdown_site
+documentclass: book
+bibliography: [book.bib]
+biblio-style: apalike
+link-citations: yes
+description: "R programlama dilini sıfırdan öğrenmek için Türkçe kaynak"
+---
+
+# Hoş Geldiniz {-}
+
+Bu site R programlama dilini sıfırdan öğrenmek isteyenler için hazırlanmıştır.
+
+## Bu Sitede Neler Öğreneceksiniz? {-}
+
+- R'nin temellerini
+- Veri analizi yapmayı
+- Görselleştirme teknikleri
+- İstatistiksel analizler
+- Final projesi: Gerçek veri analizi
+
+Haydi başlayalım!
